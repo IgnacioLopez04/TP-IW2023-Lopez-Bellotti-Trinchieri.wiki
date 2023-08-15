@@ -62,11 +62,11 @@ Escenario 1: Planear viaje.
 Un usuario quiere planificar su viaje. Para eso entra a nuestro sitio, ingresa en “Planificar viaje” y puede darle un nombre a su viaje, luego comienza a seleccionar la ruta y actividades que quiere realizar. Si no sabe qué actividades o destinos elegir, puede ir a la sección de recomendaciones y leer las opiniones de diferentes usuarios sobre las actividades para decidir si la agrega al viaje o no.
 Además, el usuario podrá seleccionar y modificar el orden en que quiera realizar cada uno de los hitos, en función de sus conveniencias.
 
-Escenario 2: Buscar viajes de otros usuarios
+Escenario 2: Buscar viajes de otros usuarios.
 
 Una persona quiere tomar ideas de viajes porque no sabe qué es lo que se puede hacer en el lugar al que viaja, o simplemente quiere conocer más acerca de esa región. Para ello, accede a nuestro sitio y en “Buscar viajes” indica el nombre de la ciudad, provincia o país al que irá, según lo específica que quiera que sea su búsqueda, y se le mostrarán los viajes a estos lugares por orden de calificación.
 
-Escenario 3: Compartir viaje
+Escenario 3: Compartir viaje.
 
 Un usuario crea un viaje y desea compartirlo, ya sea con las personas con las que va a compartir el viaje, o con cualquier persona del sitio, entonces puede hacerlo seleccionando la opción “publicar”. 
 Si desea que sea privado, es decir, solo para ciertas personas, tendrá la opción de permitirlo para personas que tengan el link (en este caso se genera un link) o de agregar usuarios como tal (indicando los nombres de usuarios), y a su vez, podrá darle permisos para editar o solo para acceder al mismo.
