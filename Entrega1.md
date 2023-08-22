@@ -42,10 +42,10 @@ Como ventaja, nuestra aplicación nos permite tener una visión estructurada per
 Es una persona estructurada que tiene muchos conocimientos acerca de la informática y le gusta viajar cada vez que puede, por eso accede al sitio para tener la planificación completa de su viaje, sabiendo los lugares que va a recorrer día a día. Para eso utiliza su computadora personal 
 * Marcela, 40 años, licenciada en administración.
 
-No tiene mucho conocimiento informático y no dispone de tiempo libre prácticamente, pero cada vez que viaja, le gusta tener una idea de lo que puede hacer, por eso accede a la aplicación desde su computadora para ver el itinerario que otros viajeros armaron y copiarlo. Para eso utiliza su computadora personal
+No tiene mucho conocimiento informático y no dispone de tiempo libre prácticamente, pero cada vez que viaja, le gusta tener una idea de lo que puede hacer, por eso accede a la aplicación desde su computadora para ver el itinerario que otros viajeros armaron y copiarlo.
 * Lucas, 55 años, dueño de una agencia de turismo.
 
-Si bien no conoce mucho de informática, sabe que es necesario mostrar un itinerario de cada día a los posibles clientes para que los mismos puedan decidir si comprar el paquete turístico o no. Por esta razón utiliza nuestra aplicación para mostrar detalladamente que destinos hay en cada uno de los días, a qué hora aproximada se llega a cada uno, y qué puntos intermedios hay, así como también especificará los sitios donde los mismos se van a hospedar. Para eso utiliza su computadora personal
+Si bien no conoce mucho de informática, sabe que es necesario mostrar un itinerario de cada día a los posibles clientes para que los mismos puedan decidir si comprar el paquete turístico o no. Por esta razón utiliza nuestra aplicación, desde su computadora, para mostrar detalladamente que destinos hay en cada uno de los días, a qué hora aproximada se llega a cada uno, y qué puntos intermedios hay, así como también especificará los sitios donde los mismos se van a hospedar.
 * Santiago, 33 años, nómada digital.
 
 Es creador de contenido en YouTube y ha decidido viajar por el mundo, pero para ello necesita una planificación inicial para encontrar los sitios más populares para generar más visitas en sus videos y así poder solventar el viaje. Accede a nuestra plataforma para guiarse por los comentarios y calificaciones que la gente ha dejado en los destinos a lo largo del tiempo. Para eso utiliza su computadora personal
