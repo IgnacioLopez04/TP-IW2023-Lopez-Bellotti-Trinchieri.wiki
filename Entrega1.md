@@ -37,6 +37,9 @@ Nuestro sitio tendrá una funcionalidad de mapa más detallada, mostrando la rut
 Como ventaja, nuestra aplicación nos permite tener una visión estructurada pero más amigable a la vista, por ejemplo, con un mapa que nos muestre los diferentes puntos que tenemos pensado visitar. Luego, a Docs uno lo puede compartir con el resto de personas y brindar autorización para editar o ver el documento, al igual que nuestra página.
  
 # ¿Para quienes está dirigido? - Perfiles de usuario
+
+EL tipo de dispositivo al que va a estar dirigido va a ser una computadora.
+
 * Juan, 22 años, estudiante de ingeniería informática.
 
 Es una persona estructurada que tiene muchos conocimientos acerca de la informática y le gusta viajar cada vez que puede, por eso accede al sitio para tener la planificación completa de su viaje, sabiendo los lugares que va a recorrer día a día. Para eso utiliza su computadora personal 
