@@ -1,6 +1,7 @@
 
 ### Flujo de estados del usuario
-![Flujo de estados de usuario](https://github.com/IgnacioLopez04/TP-IW2023-Lopez-Bellotti-Trinchieri/assets/102260484/86b097fa-dedd-4bf2-8aea-71edfaa25601)
+![image](https://github.com/IgnacioLopez04/TP-IW2023-Lopez-Bellotti-Trinchieri/assets/102260484/13dfbc4e-5e5f-46ad-8d34-a34cb217f50a)
 
 ### Flujo de páginas
-![Flujo de paginas](https://github.com/IgnacioLopez04/TP-IW2023-Lopez-Bellotti-Trinchieri/assets/102260484/bfcdb916-4113-489d-be5d-9d332a55072d)
+![image](https://github.com/IgnacioLopez04/TP-IW2023-Lopez-Bellotti-Trinchieri/assets/102260484/bf503cd2-7f50-4c5a-a8f7-0d0b8d1f312f)
+
