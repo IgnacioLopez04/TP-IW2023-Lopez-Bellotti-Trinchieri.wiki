@@ -6,4 +6,5 @@ Herramienta utilizada: Graphviz en Windows 11
 ## Diagrama de estados de viaje:
 
 
-![DiagramaEstado](https://github.com/IgnacioLopez04/TP-IW2023-Lopez-Bellotti-Trinchieri/assets/102260563/6764ebe5-e6e7-45de-ad88-9c2511d51cbc)
+![DiagramaEstado](https://github.com/IgnacioLopez04/TP-IW2023-Lopez-Bellotti-Trinchieri/assets/102260563/22447741-a080-42f7-a672-40cf0fcdd503)
+
